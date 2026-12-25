@@ -1,0 +1,6 @@
+[Unit]
+Description=Brutal new-IP rule probe (rule-only)
+After=network.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/brutal-auto.py --probe-only
